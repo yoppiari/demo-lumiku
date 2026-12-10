@@ -3,7 +3,7 @@
 // Offline-First Caching Strategy & Zero-Database Architecture
 // ==========================================================================
 
-const CACHE_NAME = 'ruang-tumbuh-preview-sponsor-v1';
+const CACHE_NAME = 'ruang-tumbuh-sponsor-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -20,8 +20,8 @@ const CORE_ASSETS = [
   './js/guidance-manager.js',
   './assets/dies-natalis-transparent.png',
   './assets/unair-fk-transparent.png',
-  './assets/sponsor-sier.png',
-  './assets/sponsor-kiw.png',
+  './assets/sponsor-sier.png?v=20261211_sponsor_v1',
+  './assets/sponsor-kiw.png?v=20261211_sponsor_v1',
   './assets/icon-192.png',
   './assets/icon-512.png',
   './assets/icon.svg',
