@@ -865,6 +865,70 @@ body::before {
   margin-top: 4px;
 }
 
+/* Portal Sponsor Slot (SIER & KIW side-by-side) */
+.portal-sponsor-card {
+  background: var(--white);
+  border: var(--border-sm);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 12px 16px 14px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.portal-sponsor-label {
+  font-family: var(--font-heading);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #52525B;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.portal-sponsor-logos {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 5cqi, 32px);
+  width: 100%;
+  min-width: 0;
+}
+
+.portal-sponsor-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.portal-sponsor-logo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.portal-sponsor-logo-sier {
+  height: clamp(28px, 9.5cqi, 48px);
+}
+
+.portal-sponsor-logo-kiw {
+  height: clamp(46px, 16cqi, 78px);
+}
+
+.portal-sponsor-divider {
+  width: 1.5px;
+  height: clamp(32px, 11cqi, 52px);
+  background: #E4E4E7;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
 /* Memphis Floating Geometric Shapes */
 .memphis-shape {
   position: absolute;

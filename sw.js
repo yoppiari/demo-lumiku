@@ -3,12 +3,12 @@
 // Offline-First Caching Strategy & Zero-Database Architecture
 // ==========================================================================
 
-const CACHE_NAME = 'ruang-tumbuh-preview-logos-v2';
+const CACHE_NAME = 'ruang-tumbuh-preview-sponsor-v1';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './css/memphis-unified.css?v=20261107_transparent_v2',
+  './css/memphis-unified.css?v=20261211_sponsor_v1',
   './js/kespro-content.js?v=20261023_v1',
   './js/selfhelp-content.js?v=20261023_v1',
   './js/kespro-app.js?v=20261023_v1',
@@ -20,6 +20,8 @@ const CORE_ASSETS = [
   './js/guidance-manager.js',
   './assets/dies-natalis-transparent.png',
   './assets/unair-fk-transparent.png',
+  './assets/sponsor-sier.png',
+  './assets/sponsor-kiw.png',
   './assets/icon-192.png',
   './assets/icon-512.png',
   './assets/icon.svg',
